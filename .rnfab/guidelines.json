@@ -1,0 +1,132 @@
+{
+  "commit-conventions.md": {
+    "Don't": {
+      "decision": "keep",
+      "default_hash": "36401d0373470b5900d0d150dbaa555252e74dd0c7abb2c96d938d7349de1ae1"
+    },
+    "Format": {
+      "decision": "keep",
+      "default_hash": "7972c0bc00d8fedd99a7dc64a31ab2dc70eb41bf230054ae4b853276401ff1d4"
+    },
+    "One commit per task": {
+      "decision": "merge",
+      "default_hash": "39b2d295e6f0e41ccd8d2c02858a6c72efb0835fb614c948d8799fe0cdd4f0e8"
+    },
+    "The pull request": {
+      "decision": "keep",
+      "default_hash": "1b286e0ad5ad6c9178ad4fbe30148c8842290469dcc9ec0c52e80e3d434e1286"
+    },
+    "Type": {
+      "decision": "keep",
+      "default_hash": "5ee59f2e89be9340a7a523881df1e7cd7e7cf2364a4ad3841bc06966ab1102b9"
+    }
+  },
+  "documentation-style.md": {
+    "Diagrams": {
+      "decision": "keep",
+      "default_hash": "3cec2c078fa4a2eddd611a51b66980ae6041ac9e4cdce07be7578f36c105d550"
+    },
+    "Formatting for the reader": {
+      "decision": "keep",
+      "default_hash": "b069dda515cc7e4e288a5e89d0ffe57c9a479993c5b19c8824e8cfe3e45612ca"
+    },
+    "Prose": {
+      "decision": "keep",
+      "default_hash": "9294f95e8b7a4a18ba10a464fe0686cdfae3b21566f0a43c4e172e1006dabd0f"
+    }
+  },
+  "review-policy.md": {
+    "Checklist": {
+      "decision": "keep",
+      "default_hash": "ad445e89ef2775ca120700c9114eec2f967cbbfe71ef8496f2db2d412e62034a"
+    },
+    "Excluded": {
+      "decision": "keep",
+      "default_hash": "71f3a5f4849a4dd954da3890fc641ddd498fcb896d0440056a99ec263c575aa5"
+    },
+    "Review loop": {
+      "decision": "keep",
+      "default_hash": "45a8d39090867cae3f5c5a215e37d21c80f2e10f65f6edee6c799f85d179bbe3"
+    },
+    "Severity": {
+      "decision": "keep",
+      "default_hash": "e4f655eb0169cd230dc26052fe23cae74256c5f785c19caf674cdb44d1e06a6c"
+    }
+  },
+  "task-style.md": {
+    "Contents": {
+      "decision": "merge",
+      "default_hash": "1d9784095b5d1a18224b74b9f2a134dd29b90b2bb2a99213be12f5dc8c079494"
+    },
+    "Description template": {
+      "decision": "keep",
+      "default_hash": "1e866ba7d8cc95254f04cf03dc83fa77fb363b7340b4b0c0d051a9b6c4996b7c"
+    },
+    "Examples": {
+      "decision": "keep",
+      "default_hash": "94643aa1817c95dc5925905e787c825e1bc07a9b6b61ab419d438d150e7bf985"
+    },
+    "Principles": {
+      "decision": "keep",
+      "default_hash": "514378d1f3ffc0f27a897946ba7c7093c0b2d0a73eee449df0e10e03d427e954"
+    },
+    "Risk tiers": {
+      "decision": "merge",
+      "default_hash": "efcaaca06992355e31c6db187680726c57fcfac3ac9c4ca9cfea18524a2b7d87"
+    },
+    "Sections": {
+      "decision": "keep",
+      "default_hash": "a629192dde4c08f2582e359373567424c8a93ff9a2aecfd85bae88e79b6b089b"
+    },
+    "Sizing": {
+      "decision": "keep",
+      "default_hash": "28ddf67b52490e86d2ab8e0d26ed09f1bc20257002596f4a8030b3e2e1db1657"
+    },
+    "Special tasks": {
+      "decision": "merge",
+      "default_hash": "d8651ba6c031a388890b3ecb6a863d68a4d06b8a052731d1bd26f39a3e15ef08"
+    },
+    "Title": {
+      "decision": "keep",
+      "default_hash": "a5c4643f3fc21af6a53aab62e27bb875ee9fb9e5a16bee5528a68199b302525c"
+    }
+  },
+  "testing.md": {
+    "Behavioral test rules": {
+      "decision": "keep",
+      "default_hash": "bbc944b22bfb167f1f18c4d2cc86fae82732782744f1dfa28569b2a2121c8485"
+    },
+    "Contents": {
+      "decision": "keep",
+      "default_hash": "b0ffd8f5da46c5459aeb0844d9ebaba0f810314e4cd6e61e5471ce519e4dbd48"
+    },
+    "Flaky tests": {
+      "decision": "take",
+      "default_hash": "f9ba0ff8f7bac90a3bc05c1d683e2888f4b6f01ddc473b0beafa9eee4bc704d0"
+    },
+    "Manual tests": {
+      "decision": "merge",
+      "default_hash": "67429d31fcf0ee07b91270c3f2d7c124347ed7d1162ed90cd829a0dfe796fa27"
+    },
+    "Manual tests in a batch": {
+      "decision": "take",
+      "default_hash": "96868b700d7ac53bc6c235d37fa526672ed8c7ab636e012b9c5deb2bf9133af9"
+    },
+    "Protecting failing tests": {
+      "decision": "take",
+      "default_hash": "9fcefd05123830c883603e6bf6c0724da3769aab1ab2c7f55c0e43227b1e0471"
+    },
+    "Test types": {
+      "decision": "keep",
+      "default_hash": "395a361f7810f464852a3a16850b92199736ffaf5eed83220335b631cb1d6269"
+    },
+    "Testing strategy format (tasks)": {
+      "decision": "take",
+      "default_hash": "22cecd74bf9abfa0fbca1cda6e1d8ab8dbc8c084cd2e4926996bd56d7ad04915"
+    },
+    "Unit tests": {
+      "decision": "keep",
+      "default_hash": "14546c920287821d03fb9deacdf1f1f1fb075ec903c1a1e3f61864d0ca3a4374"
+    }
+  }
+}

@@ -4,12 +4,13 @@ remote = "origin"
 test_command = "npm test"
 lint_command = "npm run lint"
 format_command = "npx prettier --check ."
-throwaway_test_dir = ".sdlc/local/throwaway-tests"
+throwaway_test_dir = ".rnfab/local/throwaway-tests"
 
 [kaneo]
 project_id = "p42jtml7lzaehqdphi9fowbe"
 project_slug = "EG-WEB"
 url = "https://rainbow-flame.taila02055.ts.net:8443"
+workspace_id = "1yZmTxeawGIak6j0EBb6Lr8R7QkoiYNP"
 
 [outline]
 collection_id = "1d7e7768-38a9-48ce-b248-1d9085a7c3c7"
